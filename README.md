@@ -10,7 +10,7 @@ from greet import greet
 greet("Alice")  # Hello, Alice!
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just run:
 
